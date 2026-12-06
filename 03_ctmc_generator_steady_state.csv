@@ -1,0 +1,4 @@
+"Server_State","Exit_Rate_v_per_min","Mean_Holding_Min","Steady_State_Prob_pi","Long_Run_Minutes_Per_Hour"
+"State 1: Low (<30 tx/min)",0.2031,4.92,0.4741,28.45
+"State 2: Moderate (30-55 tx/min)",0.4786,2.09,0.2543,15.26
+"State 3: Congested (>55 tx/min)",0.1338,7.48,0.2716,16.3

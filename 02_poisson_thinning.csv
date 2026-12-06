@@ -1,0 +1,4 @@
+"Stream","Thinning_Prob_p","Arrival_Rate_Per_Sec","Arrival_Rate_Per_Min","Mean_InterArrival_Sec"
+"Total Gateway Traffic N(t)",1,0.7469,44.81,1.339
+"Thinned Stream 1: Standard Retail N1(t)",0.8288,0.619,37.14,1.615
+"Thinned Stream 2: High-Value/Flagged N2(t)",0.1712,0.1279,7.67,7.82
